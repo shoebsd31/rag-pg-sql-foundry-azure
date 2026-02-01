@@ -1,0 +1,267 @@
+# ============================================
+# SECURITY - Credentials & Secrets
+# ============================================
+
+# Environment variables - CRITICAL: Contains API keys, passwords, connection strings
+.env
+.env.*
+!.env.example
+*.env
+
+# Azure credentials and configuration
+.azure/
+azure.json
+azureauth.json
+servicePrincipal.json
+
+# AWS credentials
+.aws/
+aws-credentials
+credentials.csv
+
+# GCP credentials
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+gcloud/
+application_default_credentials.json
+
+# Generic secrets and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.crt
+*.der
+secrets/
+secrets.yaml
+secrets.yml
+secrets.json
+credentials/
+credentials.json
+credentials.yaml
+credentials.yml
+*credentials*
+*secret*
+*.secret
+config.local.*
+local.settings.json
+
+# SSH keys
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+*.ppk
+known_hosts
+
+# API keys and tokens
+*.token
+api_key*
+apikey*
+auth_token*
+access_token*
+
+# Database connection files
+*.pgpass
+.pgpass
+pgpass.conf
+
+# ============================================
+# Python Virtual Environments
+# ============================================
+
+# Virtual environment directories (Linux/Mac)
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Virtual environment directories (Windows)
+Scripts/
+Lib/
+Include/
+pyvenv.cfg
+pip-selfcheck.json
+
+# Conda
+.conda/
+*.conda
+
+# ============================================
+# Python Build & Cache
+# ============================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ============================================
+# Jupyter Notebook
+# ============================================
+
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+*.ipynb_checkpoints
+
+# Executed notebooks (may contain sensitive output)
+*_executed.ipynb
+*_output.ipynb
+
+# Jupyter runtime files
+.jupyter/
+jupyter_notebook_config.py
+
+# ============================================
+# IDE & Editor
+# ============================================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains (PyCharm, IntelliJ)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+auto-save-list
+tramp
+.\#*
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# ============================================
+# Operating System
+# ============================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================
+# Logs & Debugging
+# ============================================
+
+*.log
+logs/
+log/
+*.log.*
+debug.log
+error.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================
+# Database Files
+# ============================================
+
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+!schema.sql
+!migrations/*.sql
+
+# ============================================
+# Temporary Files
+# ============================================
+
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+.cache/
+.temp/
+
+# ============================================
+# Data Files (may contain sensitive data)
+# ============================================
+
+# Avoid committing data files that might have sensitive info
+data/
+*.csv
+!sample_*.csv
+*.parquet
+*.feather
+
+# ============================================
+# Testing & Coverage
+# ============================================
+
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# ============================================
+# Documentation Build
+# ============================================
+
+docs/_build/
+site/
